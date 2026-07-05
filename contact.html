@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Maren Voss, Furniture Maker</title>
+  <meta name="description" content="Start a furniture commission with Maren Voss. Workshop hours, address, and an accessible contact form for dimensions, wood preference and timeline.">
+  <meta name="author" content="Maren Voss">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.marenvoss.example/contact.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Maren Voss | Furniture Maker">
+  <meta property="og:description" content="Start a furniture commission — workshop hours, address, and a contact form.">
+  <meta property="og:url" content="https://www.marenvoss.example/contact.html">
+  <meta property="og:image" content="https://www.marenvoss.example/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#3B2A22">
+  <link rel="icon" href="data:,">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Maren Voss</span>
+        <span class="brand__tagline">Furniture Maker · Portland, OR</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Work</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="section wrap" aria-labelledby="contact-heading">
+      <p class="section__kicker">Get in touch</p>
+      <h1 id="contact-heading">Start a commission</h1>
+
+      <div class="contact-grid">
+        <div>
+          <p>Commission slots open twice a year, in spring and fall. Send rough dimensions, a wood preference if you have one, and a sense of your timeline — I'll follow up within a week with a quote and lead time.</p>
+
+          <h2 class="subheading contact-workshop-heading">Workshop</h2>
+          <address>
+            2140 SE Foster Rd<br>
+            Portland, OR 97202<br>
+            <a href="mailto:hello@marenvoss.example">hello@marenvoss.example</a><br>
+            <a href="tel:+15035550142">(503) 555-0142</a>
+          </address>
+
+          <table class="hours-table">
+            <caption>Workshop visiting hours</caption>
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Tuesday – Friday</th><td>10:00 – 17:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>11:00 – 15:00</td></tr>
+              <tr><th scope="row">Sunday – Monday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <div
+            id="form-status"
+            class="form-status"
+            role="status"
+            aria-live="polite"
+          ></div>
+
+          <form id="commission-form" novalidate aria-describedby="form-instructions">
+            <p id="form-instructions" class="hint">Fields marked with <span class="required-flag">*</span> are required. Press Tab to move between fields; every field can be reached and completed using the keyboard alone.</p>
+
+            <div class="field">
+              <label for="full-name">Full name <span class="required-flag" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+              <input
+                type="text"
+                id="full-name"
+                name="full-name"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="full-name-error"
+              >
+              <p class="error-msg" id="full-name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address <span class="required-flag" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-hint email-error"
+              >
+              <span class="hint" id="email-hint">I'll reply from hello@marenvoss.example.</span>
+              <p class="error-msg" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number <span class="hint" style="display:inline;">(optional)</span></label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                aria-describedby="phone-error"
+              >
+              <p class="error-msg" id="phone-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <fieldset>
+                <legend>Project type <span class="required-flag" aria-hidden="true">*</span><span class="sr-only">(required)</span></legend>
+                <div class="radio-row">
+                  <input type="radio" id="project-table" name="project-type" value="Table" required>
+                  <label for="project-table">Table</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="project-casework" name="project-type" value="Casework">
+                  <label for="project-casework">Casework (shelving, sideboards)</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="project-seating" name="project-type" value="Seating">
+                  <label for="project-seating">Seating</label>
+                </div>
+                <div class="radio-row">
+                  <input type="radio" id="project-other" name="project-type" value="Other">
+                  <label for="project-other">Something else</label>
+                </div>
+                <p class="error-msg" id="project-type-error" aria-live="polite"></p>
+              </fieldset>
+            </div>
+
+            <div class="field">
+              <label for="budget">Estimated budget</label>
+              <select id="budget" name="budget">
+                <option value="">Prefer not to say</option>
+                <option value="under-2000">Under $2,000</option>
+                <option value="2000-5000">$2,000 – $5,000</option>
+                <option value="5000-10000">$5,000 – $10,000</option>
+                <option value="over-10000">Over $10,000</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Project details <span class="required-flag" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+              <span class="hint" id="message-hint">Rough dimensions, wood preference and timeline are all helpful here.</span>
+              <textarea
+                id="message"
+                name="message"
+                required
+                aria-required="true"
+                aria-describedby="message-hint message-error"
+              ></textarea>
+              <p class="error-msg" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <div class="checkbox-row">
+                <input type="checkbox" id="consent" name="consent" required aria-required="true" aria-describedby="consent-error">
+                <label for="consent">I understand my details will only be used to reply to this enquiry. <span class="required-flag" aria-hidden="true">*</span><span class="sr-only">(required)</span></label>
+              </div>
+              <p class="error-msg" id="consent-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Workshop</h2>
+          <address>
+            2140 SE Foster Rd<br>
+            Portland, OR 97202
+          </address>
+        </div>
+        <div>
+          <nav aria-label="Footer">
+            <h2>Site</h2>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="projects.html">Work</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div>
+          <h2>Elsewhere</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/example">Instagram <span class="sr-only">(opens Maren Voss's profile)</span></a></li>
+            <li><a href="https://www.are.na/example">Are.na <span class="sr-only">(opens Maren Voss's channel)</span></a></li>
+            <li><a href="mailto:hello@marenvoss.example">hello@marenvoss.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Maren Voss. All rights reserved.</p>
+        <a class="back-to-top" href="#main-content">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/form-validation.js"></script>
+</body>
+</html>
